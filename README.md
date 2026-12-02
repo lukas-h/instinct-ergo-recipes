@@ -29,7 +29,7 @@ Amazon's launch covered AWS Trainium and NVIDIA GPUs, and upstream vLLM's day-0 
 
 ## Quickstart (4× AMD Instinct MI325X)
 
-Tested on a single **4× AMD Instinct MI325X (`gfx942`, CDNA3)** node (256 GB HBM3e/GPU, 1 TB total HBM3e, 304 CUs/GPU, full-mesh 1-hop XGMI, ~1.2 TB free scratch space for checkpoints).
+Tested on **4× AMD Instinct MI325X (`gfx942`, CDNA3)** (256 GB HBM3e/GPU, 1 TB total HBM3e, 304 CUs/GPU, full-mesh 1-hop XGMI, ~1.2 TB free scratch space for checkpoints).
 
 ```bash
 # 1. Install pinned ROCm vLLM wheel, apply gfx942 adapter, and download checkpoints
@@ -46,7 +46,7 @@ python3 benchmarks/benchmark.py --input 1048564 --output 12 --concurrency 1 --ta
 
 ---
 
-## Optimization Progression (Same 4× MI325X Node)
+## Optimization Progression (4× MI325X)
 
 All measurements use independent pretokenized prompts with fresh needle codes, exact token-count verification, and streaming SSE timing.
 
