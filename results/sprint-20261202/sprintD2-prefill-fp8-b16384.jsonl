@@ -1,0 +1,2 @@
+{"tag": "sprintD2-fp8-b16384-cold-128k", "n_in": 131072, "n_out": 16, "conc": 1, "ok": "1/1", "needles": "1/1", "wall_s": 14.836, "agg_out_tps": 1.08, "input_tps": 9011.0, "stream_tps_p50": 52.06, "ttft_p50_s": 14.546, "ttft_p95_s": 14.546, "itl_p50_ms": 19.38, "itl_p95_ms": 96.0}
+{"ok": true, "needle_match": true, "ttft_s": 3.2952, "elapsed_s": 3.5784, "gen_tps": 52.97, "itl_p50_ms": 19.05, "itl_p95_ms": 94.0, "cached_tokens": 0, "prompt_tokens": 32768, "completion_tokens": 16, "tag": "sprintD2-fp8-b16384-cold-32k"}

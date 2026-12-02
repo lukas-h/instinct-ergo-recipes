@@ -1,0 +1,3 @@
+{"tag": "winner-code-edit", "prompt_tokens": 433, "completion_tokens": 640, "wall_s": 5.044, "ttft_s": 0.0, "post_first_out_tps": 126.68, "wall_out_tps": 126.88}
+{"tag": "winner-code-refactor", "prompt_tokens": 434, "completion_tokens": 640, "wall_s": 4.76, "ttft_s": 4.64, "post_first_out_tps": 5322.21, "wall_out_tps": 134.44}
+{"tag": "winner-sprintA-mixed-128k-1rps", "long_128k_ok": true, "long_128k_needle": true, "long_128k_ttft_s": 42.1234, "long_128k_input_tps": 3111.6, "chat_count": "42/42", "chat_needles": "42/42", "chat_ttft_p50_s": 0.454, "chat_ttft_p95_s": 0.624, "chat_itl_p50_ms": 176.73, "chat_itl_p95_ms": 860.0}

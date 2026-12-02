@@ -1,0 +1,16 @@
+[aiter] import [module_aiter_core] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_aiter_core.so
+No tuned Triton config for kernel '_moe_wgrad_kernel' in '/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/ops/triton/configs/gfx942/triton/moe/moe_wgrad/DEFAULT.json'; using fallback BLOCK_SIZE_N: 128, BLOCK_SIZE_K: 128, num_warps: 8, num_ctas: 1, num_stages: 2, maxnreg: None
+=== PART B1: FUSED TRITON ROUTER ===
+{"M": 5, "ref_ms": 0.0672, "ref_63L_ms": 4.23, "fused_fp32_ms": 0.0315, "fused_fp32_63L_ms": 1.99, "fused_bf16_ms": 0.0259, "fused_bf16_63L_ms": 1.63, "exact_ids_fp32": true, "max_g_diff": 9e-08, "bf16_id_match": 0.9}
+{"M": 6, "ref_ms": 0.0657, "ref_63L_ms": 4.14, "fused_fp32_ms": 0.0359, "fused_fp32_63L_ms": 2.26, "fused_bf16_ms": 0.0253, "fused_bf16_63L_ms": 1.59, "exact_ids_fp32": true, "max_g_diff": 6e-08, "bf16_id_match": 0.95833}
+{"M": 9, "ref_ms": 0.0654, "ref_63L_ms": 4.12, "fused_fp32_ms": 0.0339, "fused_fp32_63L_ms": 2.13, "fused_bf16_ms": 0.025, "fused_bf16_63L_ms": 1.58, "exact_ids_fp32": true, "max_g_diff": 6e-08, "bf16_id_match": 0.91667}
+{"M": 64, "ref_ms": 0.0649, "ref_63L_ms": 4.09, "fused_fp32_ms": 0.0309, "fused_fp32_63L_ms": 1.95, "fused_bf16_ms": 0.0254, "fused_bf16_63L_ms": 1.6, "exact_ids_fp32": true, "max_g_diff": 6e-08, "bf16_id_match": 0.98047}
+{"M": 320, "ref_ms": 0.0748, "ref_63L_ms": 4.71, "fused_fp32_ms": 0.0355, "fused_fp32_63L_ms": 2.24, "fused_bf16_ms": 0.0261, "fused_bf16_63L_ms": 1.64, "exact_ids_fp32": true, "max_g_diff": 9e-08, "bf16_id_match": 0.97188}
+{"M": 8192, "ref_ms": 0.4374, "ref_63L_ms": 27.55, "fused_fp32_ms": 0.3886, "fused_fp32_63L_ms": 24.48, "fused_bf16_ms": 0.1037, "fused_bf16_63L_ms": 6.53, "exact_ids_fp32": true, "max_g_diff": 1.2e-07, "bf16_id_match": 0.96886}
+
+=== PART B2: A16W4 SPLIT_K + INDEPENDENT UP/DOWN SWEEP ===
+{"M": 5, "cur_up_ms": 0.1067, "best_up_ms": 0.0915, "best_up_cfg": [16, 64, 256, 4, 2, 16, 2, 2, 4, 4], "cur_dn_ms": 0.0971, "best_dn_ms": 0.087, "best_dn_cfg": [16, 64, 256, 4, 2, 16, 2, 2, 4, 2], "cur_63L_ms": 12.84, "best_63L_ms": 11.25}
+{"M": 6, "cur_up_ms": 0.0962, "best_up_ms": 0.0804, "best_up_cfg": [16, 64, 256, 4, 2, 16, 2, 2, 4, 2], "cur_dn_ms": 0.0767, "best_dn_ms": 0.0767, "best_dn_cfg": [16, 64, 256, 4, 2, 16, 2, 2], "cur_63L_ms": 10.89, "best_63L_ms": 9.89}
+{"M": 9, "cur_up_ms": 0.1503, "best_up_ms": 0.1225, "best_up_cfg": [16, 64, 256, 4, 2, 16, 2, 2, 4, 2], "cur_dn_ms": 0.148, "best_dn_ms": 0.1276, "best_dn_cfg": [16, 64, 256, 4, 1, 16, 2, 4, 4, 1], "cur_63L_ms": 18.79, "best_63L_ms": 15.76}
+{"M": 320, "cur_up_ms": 0.5648, "best_up_ms": 0.5262, "best_up_cfg": [32, 64, 256, 4, 2, 16, 2, 2, 4, 1], "cur_dn_ms": 0.527, "best_dn_ms": 0.5034, "best_dn_cfg": [32, 64, 256, 4, 2, 16, 2, 2, 4, 1], "cur_63L_ms": 68.78, "best_63L_ms": 64.86}
+{"M": 8192, "cur_up_ms": 3.243, "best_up_ms": 3.1236, "best_up_cfg": [64, 128, 128, 4, 2, 16, 2, 2, 4, 1], "cur_dn_ms": 2.8264, "best_dn_ms": 2.7603, "best_dn_cfg": [128, 128, 64, 4, 2, 16, 2, 0, 4, 1], "cur_63L_ms": 382.37, "best_63L_ms": 370.69}

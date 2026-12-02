@@ -1,0 +1,1 @@
+{"ok": true, "needle_match": true, "ttft_s": 4.3993, "elapsed_s": 7.7201, "gen_tps": 76.79, "itl_p50_ms": 39.26, "itl_p95_ms": 78.0, "cached_tokens": 0, "prompt_tokens": 32768, "completion_tokens": 256, "tag": "base-k4-32k-256out"}

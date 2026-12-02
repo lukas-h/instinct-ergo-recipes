@@ -1,0 +1,149 @@
+Module torchcodec.decoders was found but failed to import
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/vllm/utils/import_utils.py", line 413, in _has_module
+    if importlib.util.find_spec(module_name) is None:
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<frozen importlib.util>", line 90, in find_spec
+ModuleNotFoundError: No module named 'torchcodec'
+Module torchcodec.decoders was found but failed to import
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/vllm/utils/import_utils.py", line 413, in _has_module
+    if importlib.util.find_spec(module_name) is None:
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<frozen importlib.util>", line 90, in find_spec
+ModuleNotFoundError: No module named 'torchcodec'
+Module torchcodec.decoders was found but failed to import
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/vllm/utils/import_utils.py", line 413, in _has_module
+    if importlib.util.find_spec(module_name) is None:
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<frozen importlib.util>", line 90, in find_spec
+ModuleNotFoundError: No module named 'torchcodec'
+Module torchcodec.decoders was found but failed to import
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/vllm/utils/import_utils.py", line 413, in _has_module
+    if importlib.util.find_spec(module_name) is None:
+       ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<frozen importlib.util>", line 90, in find_spec
+ModuleNotFoundError: No module named 'torchcodec'
+[aiter] import [module_aiter_core] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_aiter_core.so
+[aiter] import [module_aiter_core] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_aiter_core.so
+[aiter] import [module_custom_all_reduce] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_custom_all_reduce.so
+[aiter] import [module_custom_all_reduce] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_custom_all_reduce.so
+[aiter] import [module_custom_all_reduce] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_custom_all_reduce.so
+[aiter] import [module_custom_all_reduce] under /workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/module_custom_all_reduce.so
+[aiter] Custom allreduce rank 2: input pool 134217728 bytes; cutoffs AR 67108864 (prefill 67108864), AG 16777216, RS 67108864 bytes.
+[aiter] Custom allreduce rank 1: input pool 134217728 bytes; cutoffs AR 67108864 (prefill 67108864), AG 16777216, RS 67108864 bytes.
+[aiter] Custom allreduce rank 3: input pool 134217728 bytes; cutoffs AR 67108864 (prefill 67108864), AG 16777216, RS 67108864 bytes.
+[aiter] Custom allreduce rank 0: input pool 134217728 bytes; cutoffs AR 67108864 (prefill 67108864), AG 16777216, RS 67108864 bytes.
+[aiter] CustomAllreduce input pool: torch.empty (expandable_segments=False, AITER_CUSTOM_AR_RAW_INPUT_POOL=False)
+[aiter] CustomAllreduce input pool: torch.empty (expandable_segments=False, AITER_CUSTOM_AR_RAW_INPUT_POOL=False)
+[aiter] CustomAllreduce input pool: torch.empty (expandable_segments=False, AITER_CUSTOM_AR_RAW_INPUT_POOL=False)
+[aiter] CustomAllreduce input pool: torch.empty (expandable_segments=False, AITER_CUSTOM_AR_RAW_INPUT_POOL=False)
+[aiter] Custom allreduce lamport path on (20 MiB buffer); set AITER_CUSTOM_AR_DISABLE_LAMPORT=1 to disable
+[aiter] Custom allreduce lamport path on (20 MiB buffer); set AITER_CUSTOM_AR_DISABLE_LAMPORT=1 to disable
+[aiter] Custom allreduce lamport path on (20 MiB buffer); set AITER_CUSTOM_AR_DISABLE_LAMPORT=1 to disable
+[aiter] Custom allreduce lamport path on (20 MiB buffer); set AITER_CUSTOM_AR_DISABLE_LAMPORT=1 to disable
+/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+=== PART A: 4-GPU ALL-REDUCE SHOOTOUT ===
+{"shape": "M5_80KB", "mb": 0.08, "nccl_ms": 0.0293, "aiter_custom_ms": 0.0124}
+{"shape": "M5_160KB", "mb": 0.16, "nccl_ms": 0.0364, "aiter_custom_ms": 0.0093}
+{"shape": "M320_5MB", "mb": 5.0, "nccl_ms": 0.0889, "aiter_custom_ms": 0.0781, "qr_FP_ms": 0.0907, "qr_FP_err": 0.00173, "qr_INT8_ms": 0.0849, "qr_INT8_err": 0.00773, "qr_INT6_ms": 0.0681, "qr_INT6_err": 0.03012, "qr_INT4_ms": 0.0499, "qr_INT4_err": 0.12136}
+{"shape": "M320_10MB", "mb": 10.0, "nccl_ms": 0.145, "aiter_custom_ms": 0.1569, "qr_FP_ms": 0.1814, "qr_FP_err": 0.00173, "qr_INT8_ms": 0.1587, "qr_INT8_err": 0.00772, "qr_INT6_ms": 0.1302, "qr_INT6_err": 0.03013, "qr_INT4_ms": 0.087, "qr_INT4_err": 0.12142}
+{"shape": "M8192_134MB", "mb": 128.0, "nccl_ms": 1.4643, "aiter_chunk32m_ms": 1.8245, "qr_FP_ms": 1.6453, "qr_FP_err": 0.00173, "qr_INT8_ms": 1.1077, "qr_INT8_err": 0.00772, "qr_INT6_ms": 0.8751, "qr_INT6_err": 0.03014, "qr_INT4_ms": 0.6431, "qr_INT4_err": 0.12144}
+{"shape": "M8192_268MB", "mb": 256.0, "nccl_ms": 2.8779, "aiter_chunk32m_ms": 3.6427, "qr_FP_ms": 3.1568, "qr_FP_err": 0.00173, "qr_INT8_ms": 1.9891, "qr_INT8_err": 0.00773, "qr_INT6_ms": 1.5689, "qr_INT6_err": 0.03014, "qr_INT4_ms": 1.1456, "qr_INT4_err": 0.12144}
+Exception ignored while calling deallocator <function CustomAllreduce.__del__ at 0x701b783559b0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 3441, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 3438, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 849, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function IPCBuffer.__del__ at 0x701b7834eae0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 745, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function IPCBuffer.__del__ at 0x701b7834eae0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 745, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function CustomAllreduce.__del__ at 0x754cb4d259b0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 3441, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 3438, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 849, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function IPCBuffer.__del__ at 0x754cb4d1eae0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 745, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function IPCBuffer.__del__ at 0x754cb4d1eae0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 745, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function CustomAllreduce.__del__ at 0x777ec43a99b0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 3441, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 3438, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 849, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function IPCBuffer.__del__ at 0x777ec43a2ae0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 745, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function IPCBuffer.__del__ at 0x777ec43a2ae0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 745, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function CustomAllreduce.__del__ at 0x71b5051d99b0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 3441, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 3438, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 849, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function IPCBuffer.__del__ at 0x71b5051d2ae0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 745, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
+Exception ignored while calling deallocator <function IPCBuffer.__del__ at 0x71b5051d2ae0>:
+Traceback (most recent call last):
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 745, in __del__
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/dist/device_communicators/custom_all_reduce.py", line 738, in close
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/aiter/jit/utils/torch_guard.py", line 331, in wrapper_custom
+  File "/workspace/ergo-prod/env/lib/python3.14/site-packages/torch/_ops.py", line 1392, in __getattr__
+AttributeError: '_OpNamespace' 'aiter' object has no attribute 'free_meta_buffer'
