@@ -23,6 +23,7 @@ Amazon's launch covered AWS Trainium and NVIDIA GPUs, and upstream vLLM's day-0 
 | [`recipes/serve-peak-prefill.sh`](recipes/serve-peak-prefill.sh) | **Peak prompt-processing recipe** (`b=16384`, `ERGO_FP8_DENSE=1`, `--kv-cache-dtype fp8` → `8.64×` 1M KV capacity, `14.55 s` 128K, `207.6 s` 1M, non-speculative) |
 | [`recipes/serve-k8-refactor.sh`](recipes/serve-k8-refactor.sh) | **High-acceptance refactoring recipe** (`k=8` DSpark + `dspark_draft_topk=64` → `153.2 tok/s`) |
 | [`benchmarks/`](benchmarks/) | SSE streaming & needle-retrieval benchmark (`benchmark.py`), smoke test (`check_chat.py`), and 4-GPU AllReduce + Layer-1 MoE microbenchmark (`microbench_allreduce_moe.py`) |
+| [`baseline/`](baseline/) | **Non-speculative (no DSpark / no MTP) baselines** — initial vLLM bring-up vs tuned ROCm kernels across `c=1..64` and `4K..1M` context (`49.8–53.0 tok/s` single-stream, `1,007.2 agg tok/s` at `c=64`) |
 | [`results/sprint-20261202/`](results/sprint-20261202/) | Raw JSONL benchmark outputs and microbenchmark logs from our 4× MI325X test runs |
 
 ---
